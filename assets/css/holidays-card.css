@@ -1,0 +1,157 @@
+/**
+ * BookingPress Holidays Card Styles
+ * Version: 1.0.0
+ */
+
+/* Main card container */
+.bpc-holidays-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    background-color: #ffffff;
+    padding: 20px;
+    margin: 20px 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    max-width: 100%;
+    transition: box-shadow 0.3s ease;
+}
+
+.bpc-holidays-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Card title */
+.bpc-holidays-title {
+    margin: 0 0 20px 0;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #f0f0f0;
+    font-size: 24px;
+    font-weight: 600;
+    color: #333333;
+    text-align: center;
+}
+
+/* Holidays list container */
+.bpc-holidays-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Individual holiday item */
+.bpc-holiday-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    border-left: 4px solid #4a90e2;
+}
+
+.bpc-holiday-item:hover {
+    background-color: #e9ecef;
+    transform: translateX(5px);
+}
+
+/* Holiday name */
+.bpc-holiday-name {
+    font-weight: 500;
+    font-size: 16px;
+    color: #666666;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+}
+
+.bpc-holiday-icon {
+    font-size: 20px;
+}
+
+/* Holiday dates */
+.bpc-holiday-dates {
+    font-size: 14px;
+    color: #666666;
+    white-space: nowrap;
+}
+
+.bpc-holiday-date {
+    padding: 5px 12px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    border: 1px solid #d0d0d0;
+    display: inline-block;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .bpc-holidays-card {
+        padding: 15px;
+        margin: 15px 0;
+    }
+
+    .bpc-holidays-title {
+        font-size: 20px;
+        margin-bottom: 15px;
+        padding-bottom: 10px;
+    }
+
+    .bpc-holiday-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .bpc-holiday-name {
+        font-size: 15px;
+    }
+
+    .bpc-holiday-dates {
+        align-self: flex-start;
+    }
+
+    .bpc-holiday-date {
+        font-size: 13px;
+        padding: 4px 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .bpc-holidays-card {
+        padding: 12px;
+    }
+
+    .bpc-holidays-title {
+        font-size: 18px;
+    }
+
+    .bpc-holiday-name {
+        font-size: 14px;
+    }
+
+    .bpc-holiday-icon {
+        font-size: 18px;
+    }
+
+    .bpc-holidays-list {
+        gap: 10px;
+    }
+
+    .bpc-holiday-item {
+        padding: 10px;
+    }
+}
+
+/* Print styles */
+@media print {
+    .bpc-holidays-card {
+        box-shadow: none;
+        border: 1px solid #000;
+    }
+
+    .bpc-holiday-item:hover {
+        transform: none;
+    }
+}
